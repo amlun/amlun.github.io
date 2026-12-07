@@ -46,21 +46,28 @@
                 <div class="flex-shrink-0 font-bold text-xl tracking-wider text-white">
                     <a href="#home">AMLUN<span class="text-primary">.</span></a>
                 </div>
-                <!-- 桌面端菜单 -->
-                <nav class="hidden md:block">
-                    <ul class="flex space-x-8 text-sm font-medium">
-                        <li><a href="#home" class="hover:text-primary transition-colors">首页</a></li>
-                        <li><a href="#about" class="hover:text-primary transition-colors">关于</a></li>
-                        <li><a href="#demos" class="hover:text-primary transition-colors">示例</a></li>
-                        <li><a href="#projects" class="hover:text-primary transition-colors">项目</a></li>
-                        <li><a href="#contact" class="hover:text-primary transition-colors">联系我</a></li>
-                    </ul>
-                </nav>
-                <!-- 移动端菜单按钮 (仅UI展示，功能可通过JS扩展) -->
-                <div class="md:hidden">
-                    <button class="text-slate-300 hover:text-white focus:outline-none">
-                        <i class="ph ph-list text-2xl"></i>
-                    </button>
+                <div class="flex items-center gap-6">
+                    <!-- 桌面端菜单 -->
+                    <nav class="hidden md:block">
+                        <ul class="flex space-x-8 text-sm font-medium">
+                            <li><a href="#home" class="hover:text-primary transition-colors">首页</a></li>
+                            <li><a href="#about" class="hover:text-primary transition-colors">关于</a></li>
+                            <li><a href="#demos" class="hover:text-primary transition-colors">示例</a></li>
+                            <li><a href="#projects" class="hover:text-primary transition-colors">项目</a></li>
+                            <li><a href="#contact" class="hover:text-primary transition-colors">联系我</a></li>
+                        </ul>
+                    </nav>
+                    <!-- 主站入口：桌面与移动端都可见 -->
+                    <a href="https://www.amlun.com" target="_blank" class="inline-flex items-center text-sm font-medium text-primary hover:text-blue-400 transition-colors">
+                        <span>主站</span>
+                        <i class="ph ph-arrow-right ml-1 text-base"></i>
+                    </a>
+                    <!-- 移动端菜单按钮 (仅UI展示，功能可通过JS扩展) -->
+                    <div class="md:hidden">
+                        <button class="text-slate-300 hover:text-white focus:outline-none">
+                            <i class="ph ph-list text-2xl"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -84,6 +91,10 @@
                     联系我
                 </a>
             </div>
+            <p class="mt-6 text-sm text-slate-500">
+                本页托管演示与作业。个人主页与作品集见
+                <a href="https://www.amlun.com" target="_blank" class="text-primary hover:text-blue-400 font-medium transition-colors">www.amlun.com</a>
+            </p>
         </div>
     </section>
 
@@ -147,10 +158,10 @@
                     <h3 class="text-lg font-bold text-white mb-2">AI 大模型比较</h3>
                     <p class="text-slate-400 text-sm mb-5 line-clamp-2">一个对比不同 AI 大模型的在线工具，展示它们的性能和功能差异。</p>
                     <div class="flex gap-2">
-                        <a href="./demo/ai-model-comparison/index.html" target="_blank" class="flex-1 text-center py-2 bg-primary/10 hover:bg-primary/20 text-primary text-xs font-medium rounded transition-colors border border-primary/20">
+                        <a href="./demo/ai-model-compass/" target="_blank" class="flex-1 text-center py-2 bg-primary/10 hover:bg-primary/20 text-primary text-xs font-medium rounded transition-colors border border-primary/20">
                             在线预览
                         </a>
-                        <a href="https://github.com/amlun/amlun.github.io/tree/main/demo/ai-model-comparison" target="_blank" class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-lg rounded transition-colors border border-slate-700 flex items-center justify-center" title="查看源码">
+                        <a href="https://github.com/amlun/amlun.github.io/tree/main/demo/ai-model-compass" target="_blank" class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-lg rounded transition-colors border border-slate-700 flex items-center justify-center" title="查看源码">
                             <i class="ph ph-github-logo"></i>
                         </a>
                     </div>
